@@ -13,11 +13,12 @@
 /* This is the top bar that is always visible */
 .nav-container {
   display: flex;
-  justify-content: space-between;
+  /* justify-content: space-between; */
   align-items: center;
   background-color: #5DADE2;
   padding: 0.5rem 1rem;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  gap: 20%;
 }
 
 .portal-logo {
@@ -50,6 +51,7 @@
   transition: transform 0.3s ease-in-out;
   padding: 1rem;
   box-sizing: border-box;
+  display: flex;
 }
 
 /* This class is added by JS to show the menu */
@@ -140,13 +142,16 @@
   .portal-menu-list {
     flex-direction: row;
     margin-top: 0;
-    gap: 2rem;
+    gap: 4rem;
+    
   }
+  
+  
 
   /* Adjust sizes for tablet */
   .portal-menu-list img {
-    width: 45px;
-    height: 45px;
+    width: 55px;
+    height: 55px;
   }
 
   .portal-menu-list span {
@@ -158,6 +163,10 @@
 
   /* Further adjustments for desktop */
   .portal-menu-list {
-    gap: 3rem;
+    gap: 8rem;
+  }
+  .portal-menu-list img {
+    width: 65px;
+    height: 65px;
   }
 }
