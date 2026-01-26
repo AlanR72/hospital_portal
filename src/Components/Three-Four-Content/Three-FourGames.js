@@ -1,10 +1,18 @@
 import React, { useState } from "react";
 import '../../assets/Styles/GamesPage.css';
 import GamesLogo from '../../assets/images/snakesandladderslogo.png'
-import coolmathgames from '../../assets/images/coolmathsgames.png';
-import mathplayground from '../../assets/images/mathplayground.png';
-import pbskids from '../../assets/images/pbskids.png';
-import funbrain from '../../assets/images/funbrain.png';
+import coolmathgames from '../../assets/images/games-images/coolmathsgames.png';
+import mathplayground from '../../assets/images/games-images/mathplayground.png';
+import pbskids from '../../assets/images/games-images/pbskids.png';
+import funbrain from '../../assets/images/games-images/funbrain.png';
+import freezeria from '../../assets/images/games-images/freezeria.png';
+import chess from '../../assets/images/games-images/chess.png';
+import cookie from '../../assets/images/games-images/cookie.png';
+import jelly from '../../assets/images/games-images/jellytruck.png';
+import moto from '../../assets/images/games-images/moto.png';
+import run3 from '../../assets/images/games-images/run.png';
+import cbeebies from '../../assets/images/2-4-videos-images/cbeebies.png';
+import sesamestreet from '../../assets/images/games-images/sesamestreet.png';
 
 const games = [
   {
@@ -13,9 +21,9 @@ const games = [
     link: "https://www.coolmathgames.com/"
   },
   {
-    title: "Math Playground",
-    image: mathplayground,
-    link: "https://www.mathplayground.com/"
+    title: "Cbeebies",
+    image: cbeebies,
+    link: "https://www.bbc.co.uk/cbeebies"
   },
   {
     title: "PBS Kids Games",
@@ -23,30 +31,31 @@ const games = [
     link: "https://pbskids.org/games/"
   },
   {
-    title: "Funbrain Games",
-    image: funbrain,
-    link: "https://www.funbrain.com/games"
+    title: "Sesame Street",
+    image: sesamestreet,
+    link: "https://www.sesamestreet.org/"
   },
   {
     title: "Papa's Freezeria",
-    image: coolmathgames,
+    image: freezeria,
     link: "https://www.coolmathgames.com/0-papas-freezeria"
   },
   {
     title: "Run 3",
-    image: coolmathgames,
+    image: run3,
     link: "https://www.coolmathgames.com/0-run-3"
   },
   {
     title: "Cookie Clicker",
-    image: coolmathgames,
+    image: cookie,
     link: "https://www.coolmathgames.com/0-cookie-clicker"
   },
   {
     title: "Jelly Truck",
-    image: coolmathgames,
+    image: jelly,
     link: "https://www.coolmathgames.com/0-jelly-truck"
-  }
+  },
+
 ];
 
 const GamesPage = () => {

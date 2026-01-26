@@ -1,10 +1,16 @@
 import React, { useState } from "react";
 import '../../assets/Styles/GamesPage.css';
 import GamesLogo from '../../assets/images/snakesandladderslogo.png'
-import coolmathgames from '../../assets/images/coolmathsgames.png';
-import mathplayground from '../../assets/images/mathplayground.png';
-import pbskids from '../../assets/images/pbskids.png';
-import funbrain from '../../assets/images/funbrain.png';
+import coolmathgames from '../../assets/images/games-images/coolmathsgames.png';
+import mathplayground from '../../assets/images/games-images/mathplayground.png';
+import pbskids from '../../assets/images/games-images/pbskids.png';
+import funbrain from '../../assets/images/games-images/funbrain.png';
+import freezeria from '../../assets/images/games-images/freezeria.png';
+import chess from '../../assets/images/games-images/chess.png';
+import cookie from '../../assets/images/games-images/cookie.png';
+import jelly from '../../assets/images/games-images/jellytruck.png';
+import moto from '../../assets/images/games-images/moto.png';
+import run3 from '../../assets/images/games-images/run.png';
 
 const games = [
   {
@@ -29,22 +35,22 @@ const games = [
   },
   {
     title: "Papa's Freezeria",
-    image: coolmathgames,
+    image: freezeria,
     link: "https://www.coolmathgames.com/0-papas-freezeria"
   },
   {
     title: "Chess",
-    image: coolmathgames,
+    image: chess,
     link: "https://www.coolmathgames.com/0-chess"
   },
   {
     title: "Cookie Clicker",
-    image: coolmathgames,
+    image: cookie,
     link: "https://www.coolmathgames.com/0-cookie-clicker"
   },
   {
     title: "Moto X3M",
-    image: coolmathgames,
+    image: moto,
     link: "https://www.coolmathgames.com/0-moto-x3m"
   }
 
