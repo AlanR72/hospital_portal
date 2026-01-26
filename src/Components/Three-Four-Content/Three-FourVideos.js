@@ -14,6 +14,10 @@ import sesamestreetThumbnail from "../../assets/images/2-4-videos-images/sesames
 
 import babysharkThumbnail from "../../assets/images/2-4-videos-images/babysharkThumbnail.png";
 
+import msRachelThumbnail from "../../assets/images/2-4-videos-images/msrachel.png";
+
+import CBeebiesThumbnail from "../../assets/images/2-4-videos-images/cbeebies.png";
+
 //--- Import CSS ---// 
 
 import '../../assets/Styles/Three-FourVideos.css'; 
@@ -62,7 +66,7 @@ link: "https://www.youtube.com/watch?v=XqZsoesa55w"
 
 { 
 
-title: "Sesame Street Full Episodes", 
+title: "Sesame Street - Official Channel", 
 
 image: sesamestreetThumbnail, 
 
@@ -72,11 +76,31 @@ link: "https://www.youtube.com/@SesameStreet"
 
 { 
 
-title: "Bluey Full Episodes", 
+title: "Bluey - Official Channel", 
 
 image: blueyThumbnail, 
 
-link: "https://www.youtube.com/@OfficialBlueyTV" 
+link: "https://www.youtube.com/@BlueyOfficialChannel" 
+
+}, 
+
+{ 
+
+title: "Ms Rachel - Toddler Learning Videos", 
+
+image: msRachelThumbnail, 
+
+link: "https://www.youtube.com/@msrachel" 
+
+}, 
+
+{ 
+
+title: "CBeebies", 
+
+image: CBeebiesThumbnail, 
+
+link: "https://www.youtube.com/@cbeebies" 
 
 } 
 
