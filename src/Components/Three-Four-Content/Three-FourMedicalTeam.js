@@ -75,7 +75,7 @@ import '../../assets/Styles/MedicalTeam.css'
         </p>
       </div>
     ) : (
-      <p>Hi there! You don’t have a medical team assigned yet.</p>
+      <p>Hi there! You don’t have a medical team assigned yet. But don't worry we will get this updated as soon as one is assigned.</p>
     )}
   </div>
 
