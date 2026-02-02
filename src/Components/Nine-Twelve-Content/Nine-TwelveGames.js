@@ -11,6 +11,7 @@ import cookie from '../../assets/images/games-images/cookie.png';
 import jelly from '../../assets/images/games-images/jellytruck.png';
 import moto from '../../assets/images/games-images/moto.png';
 import run3 from '../../assets/images/games-images/run.png';
+import cbbc from '../../assets/images/games-images/cbbc.png';
 
 const games = [
   {
@@ -19,9 +20,9 @@ const games = [
     link: "https://www.coolmathgames.com/"
   },
   {
-    title: "Math Playground",
-    image: mathplayground,
-    link: "https://www.mathplayground.com/"
+    title: "CBBC BBC",
+    image: cbbc,
+    link: "https://www.bbc.co.uk/cbbc/games"
   },
   {
     title: "PBS Kids Games",
